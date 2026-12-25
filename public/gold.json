@@ -3,10 +3,10 @@
   "unit": "JPY / g",
   "updatedAt": "",
   "latest": {
-    "price": 20890,
-    "change": 22
+    "price": 21045,
+    "change": 177
   },
-  "generatedAt": "2026-12-25T06:55:06.781Z",
+  "generatedAt": "2026-12-25T11:58:19.687Z",
   "anchorDate": "2026-12-25",
   "ranges": {
     "1W": [
@@ -43,7 +43,7 @@
       {
         "date": "2026-12-25",
         "label": "12/25",
-        "price": 20890
+        "price": 21045
       }
     ],
     "1M": [
@@ -195,7 +195,7 @@
       {
         "date": "2026-12-25",
         "label": "12/25",
-        "price": 20890
+        "price": 21045
       }
     ],
     "1Y": [
